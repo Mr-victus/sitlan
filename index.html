@@ -344,7 +344,7 @@ function dolphin(x,y,s,cls,uid='',dark=0){const id='c'+cls+x+uid;return `<g tran
 /* details */
 
 $('venue').textContent=CFG.venue||'To be announced';$('addr').textContent=CFG.address||'';
-$('hosts').textContent=CFG.hosts?'With love, '+CFG.hosts:'With love, the Behera & Parida families';
+$('hosts').innerText=CFG.hosts?'With love,\n'+CFG.hosts:'With Love,\nBehera family';
 if(CFG.mapUrl)$('map').href=CFG.mapUrl;else{$('map').setAttribute('aria-disabled','true');$('map').textContent='Directions soon'}
 $('cal').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent("Sital & Amlan's Wedding")
   +'&dates=20270203T133000Z/20270203T173000Z&ctz=Asia/Kolkata'
